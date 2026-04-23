@@ -333,6 +333,20 @@ h3 {
   padding: 22px;
 }
 
+.timeline-card h3 {
+  margin-bottom: 14px;
+}
+
+.timeline-list {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+.timeline-list li + li {
+  margin-top: 12px;
+}
+
 .timeline-date,
 .project-tag,
 .flow-card span {
